@@ -21,7 +21,7 @@
 - Added staged review through `qa/KEYFRAME_REVIEW.md`: representative static compositions are checked before a full dynamic preview for first-use, new-style, or reasoning-heavy projects.
 - Added structured revision requests using time range, object, current problem, and target state, followed by affected keyframes or short-fragment review before rebuilding the full preview.
 - Added optional privacy-safe `STYLE_PROMPT.txt` handoff generated from the accepted final design, explicit lessons, retrospective, and approved keyframes.
-- Kept HyperFrames + GSAP as the default renderer; the reusable planning and review improvements were adapted from a Remotion tutorial without adding or silently installing Remotion.
+- Kept HyperFrames + GSAP as the default renderer and updated planning and review steps. Remotion remains optional.
 
 ## 2.2.0
 

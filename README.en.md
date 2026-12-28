@@ -1,17 +1,28 @@
-# talking-head-video-pipeline
+# Talking-Head Video Pipeline
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Local workflow for producing talking-head videos.**
+Start with raw footage, a rough cut or an existing caption track. Keep assets, style decisions and review results in a project state file so work can resume.
 
-Review the pipeline's entrypoint and prepare your own footage before running any local tools.
+```mermaid
+flowchart LR
+  A["Inventory"] --> B["Edit and captions"] --> C["Keyframes"] --> D["Preview"] --> E["Delivery check"]
+```
 
-## Getting started
+## Quick start
 
-Read the workflow and its tool dependencies in the original instructions.
+Check the environment with Bash and Python 3. To install for Codex, run `bash install.sh --codex` from the repository root and start a fresh session.
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+```sh
+bash scripts/doctor.sh
+```
 
-## Project entry point
+From your media directory ask “I have a rough cut and captions. Check their timing and make a short preview with callouts. Wait for approval before the full edit.” Inspect the state and QA templates.
 
-[SKILL.md](SKILL.md)
+## Usage notes
+
+Rough cuts, transcription and rendering depend on the selected tools and local setup. Preserve originals and review a preview first. Remove the Codex installation with `bash uninstall.sh --codex`. MIT covers the project code. GSAP and optional components such as Remotion have their own terms.
+
+## Files and resources
+
+[SKILL.md](SKILL.md) · [templates/state.template.json](templates/state.template.json) · [templates/QA_REPORT.template.md](templates/QA_REPORT.template.md) · [references/quality-gates.md](references/quality-gates.md) · [License](LICENSE) · [Detailed guide (Chinese)](GUIDE.zh-CN.md)
