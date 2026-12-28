@@ -1,6 +1,8 @@
 # Talking-Head Video Pipeline
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/talking-head-video-pipeline.html)
+
+## How can I resume a talking-head edit from a saved project state?
 
 Start with raw footage, a rough cut or an existing caption track. Keep assets, style decisions and review results in a project state file so work can resume.
 

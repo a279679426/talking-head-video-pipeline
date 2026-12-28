@@ -1,6 +1,8 @@
 # 口播视频制作与交付
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/talking-head-video-pipeline.html)
+
+## 口播视频剪到一半，怎么从上次制作步骤继续？
 
 从原片、粗剪或已有字幕开始，记录每一步的素材、风格选择与验收结果，中断后可以从项目状态继续制作。
 
